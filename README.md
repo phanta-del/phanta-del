@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Phoenix
 
-<!--
-**phanta-del/phanta-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Multidisciplinary Engineering Technology (MXET) student at **Texas A&M University**, graduating **May 2027**.
 
-Here are some ideas to get you started:
+I'm interested in **embedded systems and firmware**, **robotics**, **hardware and PCB design**, and **controls and power electronics**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently working on
+- An autonomous and teleoperated **Mecanum-drive robot** with a 3-DOF arm, built on a microcontroller + Wi-Fi platform
+
+### Looking for
+- Full-time roles starting after May 2027 in embedded, robotics or hardware engineering
+
+### Connect
+- [LinkedIn](https://www.linkedin.com/in/phoenix-maravilla-a393283a9/)
